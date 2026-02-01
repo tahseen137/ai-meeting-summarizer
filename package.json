@@ -1,0 +1,31 @@
+{
+  "name": "ai-meeting-summarizer",
+  "version": "1.0.0",
+  "description": "Chrome extension that records, transcribes, and summarizes meetings using AI",
+  "scripts": {
+    "build": "echo 'No build step required - pure vanilla JS'",
+    "package": "zip -r ai-meeting-summarizer.zip . -x '*.git*' 'node_modules/*' '*.DS_Store' 'create-icons.html' 'package.json' 'package-lock.json'",
+    "test": "echo 'Manual testing required - load as unpacked extension'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "meeting",
+    "transcription",
+    "ai",
+    "whisper",
+    "claude",
+    "productivity",
+    "notes",
+    "summary"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ai-meeting-summarizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/ai-meeting-summarizer/issues"
+  },
+  "homepage": "https://github.com/yourusername/ai-meeting-summarizer#readme"
+}
