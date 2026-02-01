@@ -23,7 +23,7 @@ You'll need API keys from:
 
 1. **Download the extension**
    ```bash
-   git clone https://github.com/yourusername/ai-meeting-summarizer.git
+   git clone https://github.com/tahseen137/ai-meeting-summarizer.git
    cd ai-meeting-summarizer
    ```
 
@@ -323,7 +323,7 @@ MIT License - see LICENSE file for details
 ## Support
 
 - **Email**: support@aimeetingsummarizer.com
-- **Issues**: [GitHub Issues](https://github.com/yourusername/ai-meeting-summarizer/issues)
+- **Issues**: [GitHub Issues](https://github.com/tahseen137/ai-meeting-summarizer/issues)
 - **Documentation**: [Full Docs](https://docs.aimeetingsummarizer.com)
 
 ## Changelog

@@ -67,6 +67,6 @@ No migration needed - this is the first public release!
 ## Support
 
 For issues or questions:
-- 🐛 Bug reports: [GitHub Issues](https://github.com/yourusername/ai-meeting-summarizer/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/yourusername/ai-meeting-summarizer/discussions)
+- 🐛 Bug reports: [GitHub Issues](https://github.com/tahseen137/ai-meeting-summarizer/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/tahseen137/ai-meeting-summarizer/discussions)
 - 📧 Email: support@aimeetingsummarizer.com

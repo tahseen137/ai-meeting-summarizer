@@ -17,7 +17,7 @@ Thank you for your interest in contributing! This document provides guidelines f
 
 1. **Fork and Clone**
    ```bash
-   git clone https://github.com/yourusername/ai-meeting-summarizer.git
+   git clone https://github.com/tahseen137/ai-meeting-summarizer.git
    cd ai-meeting-summarizer
    ```
 
@@ -268,8 +268,8 @@ Report unacceptable behavior to: conduct@aimeetingsummarizer.com
 
 ## Questions?
 
-- **General questions**: Open a [Discussion](https://github.com/yourusername/ai-meeting-summarizer/discussions)
-- **Bug reports**: Open an [Issue](https://github.com/yourusername/ai-meeting-summarizer/issues)
+- **General questions**: Open a [Discussion](https://github.com/tahseen137/ai-meeting-summarizer/discussions)
+- **Bug reports**: Open an [Issue](https://github.com/tahseen137/ai-meeting-summarizer/issues)
 - **Security issues**: Email security@aimeetingsummarizer.com
 - **Everything else**: support@aimeetingsummarizer.com
 

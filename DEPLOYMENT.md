@@ -17,7 +17,7 @@
 
 3. **Privacy Policy**
    - Must be hosted on a publicly accessible URL
-   - Can use GitHub Pages: `https://yourusername.github.io/ai-meeting-summarizer/PRIVACY.html`
+   - Can use GitHub Pages: `https://tahseen137.github.io/ai-meeting-summarizer/PRIVACY.html`
 
 ### Step-by-Step Deployment
 

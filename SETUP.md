@@ -38,7 +38,7 @@ Complete setup instructions for getting the extension running.
 
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/yourusername/ai-meeting-summarizer.git
+   git clone https://github.com/tahseen137/ai-meeting-summarizer.git
    ```
 
 2. Open Chrome and navigate to:
@@ -278,8 +278,8 @@ If you hit rate limits:
 
 **Resources:**
 - 📖 [Full Documentation](README.md)
-- 🐛 [Report a Bug](https://github.com/yourusername/ai-meeting-summarizer/issues)
-- 💬 [Discussions](https://github.com/yourusername/ai-meeting-summarizer/discussions)
+- 🐛 [Report a Bug](https://github.com/tahseen137/ai-meeting-summarizer/issues)
+- 💬 [Discussions](https://github.com/tahseen137/ai-meeting-summarizer/discussions)
 - 📧 [Email Support](mailto:support@aimeetingsummarizer.com)
 
 **Before asking for help:**

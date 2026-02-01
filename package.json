@@ -22,10 +22,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/ai-meeting-summarizer.git"
+    "url": "https://github.com/tahseen137/ai-meeting-summarizer.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/ai-meeting-summarizer/issues"
+    "url": "https://github.com/tahseen137/ai-meeting-summarizer/issues"
   },
-  "homepage": "https://github.com/yourusername/ai-meeting-summarizer#readme"
+  "homepage": "https://github.com/tahseen137/ai-meeting-summarizer#readme"
 }
